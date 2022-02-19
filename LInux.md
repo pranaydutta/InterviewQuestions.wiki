@@ -34,14 +34,56 @@ touch -a file1
 To change modify timestamp:
 touch -m file1
 To see timestamp
-stat file1
+>stat file1
 
 
 To see hidden file:
-ls -a
+>ls -a
 
 To see all file with details:
-ls -l
+>ls -l
 
 To see all command history
 history
+
+if you want to print working directory
+
+>pwd
+To create hidden file and dir
+---------------------------------
+>cat .file1
+>cat mkdir .dir1
+ To Copy file1 to file2
+-------------------------------
+>cp file1 file2
+
+To cut and paste in different directory
+>mv file1 dir1
+
+To rename the file
+--------------------
+>mv file1 myfile
+
+To check system details
+>hostname
+
+To check ip address
+>ifconfig
+
+To start the service
+chkconfig httpd on(Here apache server will be on,if computer restarting)
+
+if we want to check software installed or not
+>which httpd(it will show the version,if installed)
+
+To show show user.
+whoami
+
+To search 
+> grep root /root/passwd .it will show all the root word in passwd file
+
+
+
+
+
+ 
