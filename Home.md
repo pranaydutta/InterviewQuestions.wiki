@@ -16,7 +16,7 @@ DevOps Interview Questions
 
 
 
-**KUbernetes**
+**Kubernetes**
 
 1.Deployment strategy(Rollback and Recreate)
 2. 
