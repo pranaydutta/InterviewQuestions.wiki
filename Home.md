@@ -1,7 +1,7 @@
 DevOps Interview Questions
 ==========================
 
-GIT:
+**GIT**
 1. Difference between git pull and git fetch.
 2. How to remove particular file from git staging.\
      suppose we did "git add a b c d" now we want to modify in d file so how to do that.
@@ -16,26 +16,26 @@ GIT:
 
 
 
-KUbernetes:
+**KUbernetes**
 
 1.Deployment strategy(Rollback and Recreate)
 2. 
 
-Helm:
+**Helm**
 
 1.Difference between Tier2 and Tier3 .
 
 
 
 
-Docker:
+**Docker**
 1.Docker Compose and Docker Swarn
 2. DockerIgnore file
 3. How to clear used and unused Container at a time.
   -- docker prune -a
 4. How to build image for customized dockerfile name(instead diff name Dockerfile)
 
-Maven:
+**Maven**
 
 1. If we dont want to pull dependency from .m2 folder,want to pull from central repo, what configuration?
 
