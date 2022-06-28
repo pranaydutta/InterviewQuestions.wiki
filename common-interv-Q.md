@@ -52,11 +52,9 @@ Angular:
 9.what is dependency injection in angular?
 10.what are the new features in angular6?
 11.how to call rest call from angular?
-12.what is component in  Angular what is moduel  in  Angular
-13.what are the directives in Angular?
-14.what are declratives in Angular?
+12.what is component in  Angular what is module  in  Angular
 15.how to share the data from one compnent to another component?
-16.what is lazy loaing in angular?
+16.what is lazy loading in angular?
 17.what is service in angular2?
 18.useof  @NgModel
 19.@Injectble
