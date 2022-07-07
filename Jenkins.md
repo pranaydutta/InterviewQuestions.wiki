@@ -26,6 +26,20 @@ step5. check .bash_profile file is available in  C:\Users\PRANAY,if available th
 export JENKINS_HOME=E:\Installation\jenkinshome 
 step6: restart jenkins
 
+4. How to start jenkins in different port 
+Ans: java -jar -hTtpPort=8081
+
+5.How to create user
+Ans:manage jenkins->managae user->create user
+
+Problem:Here new user has all acces which has admin,So this is not good,We need like,tester has some access,Manage has some other access,so for this,we need to add "role strategy plugin"
+ here you add plugin in two ways
+1. add from manage plugin from jenkins UI
+2.search in google download .hpi file and placed in E:\Installation\jenkinshome\plugins and restart
+3.After installing plugin ,you can see option for Manage and Assign Roles in manage jenkins and you can add role in global labels and projects label
+
+
+
 
 
 
