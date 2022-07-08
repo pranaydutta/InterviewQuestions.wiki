@@ -36,7 +36,31 @@ Problem:Here new user has all acces which has admin,So this is not good,We need 
  here you add plugin in two ways
 1. add from manage plugin from jenkins UI
 2.search in google download .hpi file and placed in E:\Installation\jenkinshome\plugins and restart
-3.After installing plugin ,you can see option for Manage and Assign Roles in manage jenkins and you can add role in global labels and projects label
+3.After installing plugin ,you can see option for Manage and Assign Roles in manage jenkins and you can add role in global labels and projects label.
+
+
+Basic configuration:
+Navigate to Manage Jenkins->configure System->System Message
+in System Message,you can give any message,it will show in home page of jenkins,you can give in html format also
+ if html format is not working,then do below configuration.
+Manage Jenkins->Configure SGlobal Security->Markup Formatter*(change plain text to Safe HTML)..
+
+Quiet period:This option is for non zero value newly ,triggered builds of this project will be added to the queue, but Jenkins will wait for the specified period of time (in seconds) before actually starting the build.
+
+SCM checkout retry count: It will retry to checkout from SCM,if fail to checkout .
+
+Restrict project naming:This option will restrict to for project naming conventions,you can give any random project name
+
+How to run job remotely:
+1.create freestyle project 
+2.click on configure
+3.checked option for  Trigger builds remotely (e.g., from scripts)
+4.give any token in Authentication Token section
+5.copy generated url "JENKINS_URL/job/Testproject3/build?token=TOKEN_NAME",change JENKINS_url WITH YOUR URL(localhost:8080) and TOKEN_NAME=generated tocken in Authentication Token section
+5.run through browser,you can also run through another system by changing ip address.
+
+
+
 
 
 
