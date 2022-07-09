@@ -59,6 +59,9 @@ How to run job remotely:
 5.copy generated url "JENKINS_URL/job/Testproject3/build?token=TOKEN_NAME",change JENKINS_url WITH YOUR URL(localhost:8080) and TOKEN_NAME=generated tocken in Authentication Token section
 5.run through browser,you can also run through another system by changing ip address.
 
+> if sh command is not working ,then add E:\Installation\Git\bin\sh.exe in Shell executable.
+
+
 
 
 
