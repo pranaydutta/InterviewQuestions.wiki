@@ -61,6 +61,10 @@ How to run job remotely:
 
 > if sh command is not working ,then add E:\Installation\Git\bin\sh.exe in Shell executable.
 
+Working with jenkins cli:
+1.execute http://localhost:8081/cli/(here you can see command)
+2.you can see this command "java -jar [jenkins-cli.jar](http://localhost:8081/jnlpJars/jenkins-cli.jar) -s http://localhost:8080/"
+3.need to download jenkins-cli.jar 
 
 
 
