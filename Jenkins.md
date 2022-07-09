@@ -67,6 +67,18 @@ Working with jenkins cli:
 3.need to download jenkins-cli.jar 
 
 
+> To add checkbox,radio buttob,Text field,Add "extended choice parameter"
+
+>Pass parameter to another job.
+
+How to pass values to parameters from one job to another job
+Step 1 : Start Jenkins
+Step 2 : Manage Jenkins - Manage Plugins
+Step 3 : Create a parametrised job
+Step 4 : Create a new upstream job
+Step 5 : In Post Build Actions -    
+Select - Trigger parameterised build on other projects   
+Pass the parameters
 
 
 
